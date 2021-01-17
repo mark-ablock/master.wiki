@@ -1,4 +1,4 @@
-* **ABlock** does not collect any data of any kind.
+**ABlock** does not collect any data of any kind.
 
 * **ABlock** has no home server.
 * **ABlock** doesn't embed any kind of analytic hooks in its code.
